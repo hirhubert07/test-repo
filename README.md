@@ -18,3 +18,6 @@
 
   ## Now this is the pull document line to include in the local repository
       + Starting from here, add the necessary lines that you wish to push again on GitHub.
+      + This is the second line.
+      + This is the third line.
+      + This is the fourth line.
