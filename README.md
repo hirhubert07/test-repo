@@ -15,3 +15,6 @@
 **Enjoy using Git and Github HAGUMA07**
 
   This is the new file to update
+
+  ## Now this is the pull document line to include in the local repository
+      + Starting from here, add the necessary lines that you wish to push again on GitHub.
