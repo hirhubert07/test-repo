@@ -8,9 +8,9 @@
 
 # Things that I've covered:
 
-  + Downloading and installing Git and Github.
-  + Connecting VS Code with online version control known as Github.
-  + Learning the basic commands for interacting with local repository.
+  + `Downloading and installing Git and Github.`
+  + `Connecting VS Code with online version control known as Github.`
+  + `Learning the basic commands for interacting with local repository.`
 
 **Enjoy using Git and Github HAGUMA07**
 
